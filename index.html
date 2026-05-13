@@ -5,78 +5,86 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
 </head>
+
 <style>
         *{
             margin:0;
             padding:0;
             box-sizing:border-box;
-
         }
 
         body{
-            height:100vh;
-            width: 100vw;
+            min-height:100vh;
+            width:100%;
             display:flex;
-           align-items: center;
-           justify-content: center;
+            align-items:center;
+            justify-content:center;
+            padding:20px;
             background-image: linear-gradient(205deg, #1e3c72 10%, #2a5298 90%);
         }
 
         .box{
             width:30%;
-            height: 70%;
+            min-width:280px;
+            max-width:400px;
             background:white;
             padding:30px;
             border-radius:20px;
             text-align:center;
-            overflow: hidden;
         }
-        img{
-          height: 150px;
-          width: 150px;
-          border-radius: 100%;
-          object-fit: cover;
-          border: 4px solid rgb(87, 135, 238);
-        }
-        h1{
-            /* color: white; */
-            padding: 3px;
-            background: #829cf0fd;
-            margin: 0% 10% 5% 10%;
-            border-radius: 5px;
-            border: 1px solid rgb(0, 102, 255);
-        }
-        p{
-            padding: 3px;
-            background: #85f3f7fd;
-            margin: 0% 10% 10% 10%;
-            border-radius: 5px;
-            border: 1px solid rgb(1, 55, 248);
-        }
-        a{
-                color: white;
-                margin: 8px;
-                padding: 10px;
-                text-decoration: none;
-                font-size: 17px;
-                font-weight: 600;
-                border-radius: 5px;
-                font-family: Arial, Helvetica, sans-serif;
 
+        img{
+          height:150px;
+          width:150px;
+          border-radius:100%;
+          object-fit:cover;
+          border:4px solid rgb(87, 135, 238);
         }
+
+        h1{
+            padding:3px;
+            background:#52a7ecfd;
+            margin:0% 10% 5% 10%;
+            border-radius:5px;
+            border:1px solid rgba(9, 14, 17, 0.527);
+        }
+
+        p{
+            padding:3px;
+            background:#85f3f7fd;
+            margin:0% 10% 5% 10%;
+            border-radius:5px;
+            border:1px solid rgb(1, 55, 248);
+        }
+
+        a{
+            color:white;
+            margin:8px;
+            padding:10px;
+            text-decoration:none;
+            font-size:17px;
+            font-weight:600;
+            border-radius:5px;
+            font-family: Arial, Helvetica, sans-serif;
+            display:inline-block;
+        }
+
         .a1{
-            background: green;
+            background:green;
         }
+
         .a2{
-            background: rgb(11, 207, 11);
+            background:rgb(11, 207, 11);
         }
-        
+
         .a3{
-            background: rgb(10, 146, 236);
+            background:rgb(10, 146, 236);
         }
-        
+
 </style>
+
 <body>
+
     <div class="box">
         <img src="A6h.jpeg" alt="">
         <h1>Profile Card</h1>
@@ -85,5 +93,6 @@
         <a class="a2" href="https://wa.me/+919470713408">Whatsapp</a>
         <a class="a3" href="mailto:abhaykr2049@gmail.com">E-mail</a>
     </div>
+
 </body>
 </html>
